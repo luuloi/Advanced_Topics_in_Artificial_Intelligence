@@ -10,8 +10,8 @@
 - [Pracetice][![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1Kl9rTTYzNUv0gn5-yRIZlAH7xoq1VBBH?usp=sharing)
 - [Homework 01: Height vs Weight Data](Lecture_01/weight-height.csv)
 
-[**02. Feature Selection in Machine Learning for Bio-Medical Data [Loi] - 02/12/2026; ROOM I33**](Lecture_01/)
-- [Feature Selection](Lecture_02/Lecture01_FeatureSelection.pdf)
+[**02. Introudction to Feature Selection in Machine Learning: p >> n [Loi] - 30/12/2026**](Lecture_02/)
+- [Feature Selection](Lecture_02/Lecture02_FeatureSelection.pdf)
 - [Introduction to GWAS](Lecture_02/Introduction_to_GWAS.pdf)
 - Exercises:
     + [Dataset 1: DNA methylation](Dataset/DNA_methylation_beta_value.csv)
