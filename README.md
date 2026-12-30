@@ -18,3 +18,21 @@
     + [Dataset 2: Cleveland Heart Disease](Dataset/Cleveland_Clinic_Heart_Disease_Dataset.csv)
     + [Dataset 3: Breast cancer gene expression - CuMiDa](https://www.kaggle.com/datasets/brunogrisci/breast-cancer-gene-expression-cumida)
 
+[**03. Filter Methods for Feature Selection [Loi] - 30/12/2026**](Lecture_03/)
+- [PDF](Lecture_02/Lecture02_Filter_Methods.pdf)
+- Homework: Using the above data from Lecture 02
+- 
+[**04. Embedded Methods (Lasso) for Feature Selection [Loi] - 04/01/2027**](Lecture_04/)
+- [PDF](Lecture_03/Lecture03_Embedded_Methods.pdf)
+- [Lasso in python](https://medium.com/@lomashbhuva/lasso-regression-l1-regularization-explained-with-practical-examples-a2560a784af2)
+- [Exercise 1](https://www.kaggle.com/code/tilii7/modeling-stroke-dataset-with-lasso-regression/input)
+- [Exercise 2](https://www.kaggle.com/code/galibce003/ridge-lasso-elastic-net-diabetes-dataset/notebook)
+
+[**05. Foundation of Information Theory [Loi] - 18PM 04/01/2027**](Lecture_05/)
+- [PDF](Lecture_04/Lecture04_Foundation_Information_Theory.pdf)
+
+[**06. Embedded Methods (Feature Importance using Random Forest) for Feature Selection - 06/01/2027; ROOM I33**](Lecture_06/)
+
+
+- [PDF](https://github.com/luuloi/Biomedical_Data_Analysis/blob/main/Lecture_05/Lecture05_Embedded_Methods_FI_RandomForest.pdf)
+- [COVID-19 servere detection and COMER_score](https://github.com/luuloi/Biomedical_Data_Analysis/blob/main/Lecture_05/COMER_V3.0.pdf)
