@@ -21,7 +21,7 @@
 [**03. Filter Methods for Feature Selection [Loi] - 30/12/2026**](Lecture_03/)
 - [PDF](Lecture_02/Lecture02_Filter_Methods.pdf)
 - Homework: Using the above data from Lecture 02
-- 
+  
 [**04. Embedded Methods (Lasso) for Feature Selection [Loi] - 04/01/2027**](Lecture_04/)
 - [PDF](Lecture_03/Lecture03_Embedded_Methods.pdf)
 - [Lasso in python](https://medium.com/@lomashbhuva/lasso-regression-l1-regularization-explained-with-practical-examples-a2560a784af2)
