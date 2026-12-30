@@ -1,14 +1,14 @@
 # Advanced Topics in Artificial Intelligence (AI)
 
 [**00. Giới thiệu môn học Phân tích dữ liệu Y Sinh [Loi] - 28/12/2026**](Lecture_00/)
-- [PDF](Lecture_00/Lecture_00_Data_Science_Introduction_2026Dec28.pdf)
+- [PDF](Lecture_00/Lecture_00_Data_Science_Introduction.pdf)
 - [Youtube: Xét nghiệm gen hay xem bói 4.0?](https://www.youtube.com/watch?v=Qac1Bd8V8_I)
-- [Homework 00](Lecture_00/Bai_Tap_00.pdf)
 
-[**01. Review Linear Algebra 1 [Loi] - 28/12/2026**](Lecture_00/)
-- [PDF](Lecture_01/Lecture_01_math.pptx)
-- [Youtube: Xét nghiệm gen hay xem bói 4.0?](https://www.youtube.com/watch?v=Qac1Bd8V8_I)
-- [Homework 00](Lecture_00/Bai_Tap_00.pdf)
+[**01. Review Linear Algebra 1 and Simple Linear Regression [Loi] - 30/12/2026**](Lecture_01/)
+- [Review Math 1](Lecture_01/Lecture_01_math.pptx)
+- [Simple Linear Regression](Lecture_01/)
+- [Homework 01: Height vs Weight Data](Lecture_01/)
+- [Pracetice][![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1Kl9rTTYzNUv0gn5-yRIZlAH7xoq1VBBH?usp=sharing)
 
 [**02. Feature Selection in Machine Learning for Bio-Medical Data [Loi] - 02/12/2026; ROOM I33**](Lecture_01/)
 - [Feature Selection](Lecture_01/Lecture01_FeatureSelection.pdf)
