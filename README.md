@@ -4,13 +4,13 @@
 - [PDF](Lecture_00/Lecture_00_Data_Science_Introduction.pdf)
 - [Youtube: Xét nghiệm gen hay xem bói 4.0?](https://www.youtube.com/watch?v=Qac1Bd8V8_I)
 
-[**01. Review Linear Algebra 1 and Simple Linear Regression [Loi] - 30/12/2026**](Lecture_01/)
+[**01. Review Linear Algebra 1 and Simple Linear Regression - 30/12/2026**](Lecture_01/)
 - [Review Math 1](Lecture_01/Lecture_01_math.pptx)
 - [Simple Linear Regression](Lecture_01/Lecture_01.pptx)
 - [Pracetice][![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1Kl9rTTYzNUv0gn5-yRIZlAH7xoq1VBBH?usp=sharing)
 - [Homework 01: Height vs Weight Data](Lecture_01/weight-height.csv)
 
-[**02. Introudction to Feature Selection in Machine Learning: p >> n [Loi] - 30/12/2026**](Lecture_02/)
+[**02. Introudction to Feature Selection in Machine Learning: p >> n - 30/12/2026**](Lecture_02/)
 - [Feature Selection](Lecture_02/Lecture02_FeatureSelection.pdf)
 - [Introduction to GWAS](Lecture_02/Introduction_to_GWAS.pdf)
 - Exercises:
@@ -18,21 +18,24 @@
     + [Dataset 2: Cleveland Heart Disease](Dataset/Cleveland_Clinic_Heart_Disease_Dataset.csv)
     + [Dataset 3: Breast cancer gene expression - CuMiDa](https://www.kaggle.com/datasets/brunogrisci/breast-cancer-gene-expression-cumida)
 
-[**03. Filter Methods for Feature Selection [Loi] - 30/12/2026**](Lecture_03/)
-- [PDF](Lecture_02/Lecture02_Filter_Methods.pdf)
-- Homework: Using the above data from Lecture 02
+[**03. Filter Methods - Pearson Correlation for Feature Selection - 30/12/2026**](Lecture_03/)
+- [PDF](Lecture_03/Lecture03_Filter_Method.pdf)
+- Homework: See last lecture slide and using the above data from Lecture 02
   
-[**04. Embedded Methods (Lasso) for Feature Selection [Loi] - 04/01/2027**](Lecture_04/)
-- [PDF](Lecture_03/Lecture03_Embedded_Methods.pdf)
-- [Lasso in python](https://medium.com/@lomashbhuva/lasso-regression-l1-regularization-explained-with-practical-examples-a2560a784af2)
+[**04. Embedded Methods (Lasso) for Feature Selection - 04/01/2027**](Lecture_04/)
+- [PDF](Lecture_04/Lecture04_Embedded_Method.pdf)
+- [Lasso in Python](https://medium.com/@lomashbhuva/lasso-regression-l1-regularization-explained-with-practical-examples-a2560a784af2)
+- [Lasso in R](https://www.geeksforgeeks.org/r-language/lasso-regression-in-r-programming/)
 - [Exercise 1](https://www.kaggle.com/code/tilii7/modeling-stroke-dataset-with-lasso-regression/input)
 - [Exercise 2](https://www.kaggle.com/code/galibce003/ridge-lasso-elastic-net-diabetes-dataset/notebook)
 
-[**05. Foundation of Information Theory [Loi] - 18PM 04/01/2027**](Lecture_05/)
-- [PDF](Lecture_04/Lecture04_Foundation_Information_Theory.pdf)
+[**05. Foundation of Information Theory and Filter Methods - Mutual Information - 04/01/2027**](Lecture_05/)
+- [PDF](Lecture_05/Lecture05_Foundation_Information_Theory.pdf)
 
-[**06. Embedded Methods (Feature Importance using Random Forest) for Feature Selection - 06/01/2027; ROOM I33**](Lecture_06/)
+[**06. Embedded Methods: From Information Gain in Desion Tree to Feature Importance in Random Forest - 06/01/2027**](Lecture_06/)
+- [PDF](Lecture_05/Lecture05_Embedded_Methods_FI_RandomForest.pdf)
+- [COVID-19 servere detection and COMER_score](Lecture_05/COMER_V3.0.pdf)
+- [Exercise 1](https://medium.com/@brandon93.w/decision-tree-random-forest-and-xgboost-an-exploration-into-the-heart-of-machine-learning-90dc212f4948)
+- 
 
 
-- [PDF](https://github.com/luuloi/Biomedical_Data_Analysis/blob/main/Lecture_05/Lecture05_Embedded_Methods_FI_RandomForest.pdf)
-- [COVID-19 servere detection and COMER_score](https://github.com/luuloi/Biomedical_Data_Analysis/blob/main/Lecture_05/COMER_V3.0.pdf)
