@@ -1,6 +1,6 @@
 # Advanced Topics in Artificial Intelligence (AI)
 
-[**00. Giới thiệu môn học Phân tích dữ liệu Y Sinh [Loi] - 28/12/2026**](Lecture_00/)
+[**00. Introduction to Advanced Topics in Artificial Intelligence - 28/12/2026**](Lecture_00/)
 - [PDF](Lecture_00/Lecture_00_Data_Science_Introduction.pdf)
 - [Youtube: Xét nghiệm gen hay xem bói 4.0?](https://www.youtube.com/watch?v=Qac1Bd8V8_I)
 
