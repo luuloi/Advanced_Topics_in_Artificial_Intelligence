@@ -74,4 +74,9 @@
 [**14. Continual Learning and Its application in Medical Data Analysis - 15/01/2027**](Lecture_14/)
 - [PDF](Lecture_14/)
 
+[**15. AI and Foundation Models for Whole Slide Images in Digital Pathology [Minh] - 15/01/2027**](Lecture_15/)
+- [PDF](Lecture_15/)
+- [Google Slide](https://docs.google.com/presentation/d/1JNLN16q40BJ57voPsIhpEM4E64kLecPd/edit?usp=sharing&ouid=115978043155346144711&rtpof=true&sd=true)
+
+
 
