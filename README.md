@@ -36,6 +36,16 @@
 - [PDF](Lecture_05/Lecture05_Embedded_Methods_FI_RandomForest.pdf)
 - [COVID-19 servere detection and COMER_score](Lecture_05/COMER_V3.0.pdf)
 - [Exercise 1](https://medium.com/@brandon93.w/decision-tree-random-forest-and-xgboost-an-exploration-into-the-heart-of-machine-learning-90dc212f4948)
-- 
+
+[**07. Logistic Regression and PR, RR, OR, HR [Loi] - 06/01/2027**](Lecture_07/)
+- [PDF](Lecture_07/Lecture07_Logistic_Regression.pdf)
+- [PDF](Lecture_07/PR_RR_OR_HR.pdf)
+- [How to Calculate Odds Ratios in Logistic Regression Model in R](https://www.statology.org/r-logistic-regression-odds-ratio/)
+- [Generate Odds Ratio plots from logistic regression models](https://craig-parylo.github.io/plotor/)
+- [Exercise 1](https://www.ahajournals.org/doi/10.1161/circulationaha.106.682658)
+- [Exercise 2](https://www.redjournal.org/article/S0360-3016(21)02646-8/fulltext)
+- [Exercise 3](https://www.kaggle.com/datasets/captainozlem/framingham-chd-preprocessed-data)
+
+  
 
 
