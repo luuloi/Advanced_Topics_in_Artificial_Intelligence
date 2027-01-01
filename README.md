@@ -37,7 +37,7 @@
 - [COVID-19 servere detection and COMER_score](Lecture_05/COMER_V3.0.pdf)
 - [Exercise 1](https://medium.com/@brandon93.w/decision-tree-random-forest-and-xgboost-an-exploration-into-the-heart-of-machine-learning-90dc212f4948)
 
-[**07. Logistic Regression and PR, RR, OR, HR [Loi] - 06/01/2027**](Lecture_07/)
+[**07. Logistic Regression and PR, RR, OR, HR - 06/01/2027**](Lecture_07/)
 - [PDF](Lecture_07/Lecture07_Logistic_Regression.pdf)
 - [PDF](Lecture_07/PR_RR_OR_HR.pdf)
 - [How to Calculate Odds Ratios in Logistic Regression Model in R](https://www.statology.org/r-logistic-regression-odds-ratio/)
@@ -46,6 +46,32 @@
 - [Exercise 2](https://www.redjournal.org/article/S0360-3016(21)02646-8/fulltext)
 - [Exercise 3](https://www.kaggle.com/datasets/captainozlem/framingham-chd-preprocessed-data)
 
-  
+[**08. From Simple Neural Network (NN) to Deep Learning (DL): A Basic Review - 08/01/2027**](Lecture_08/)
+- [PDF](Lecture_08/)
+
+[**09. Class Imbalance: Problems and Solutions - 08/01/2027**](Lecture_09/)
+- [PDF](Lecture_09/)
+
+[**10. An introudction to Interpretable Machine Learning - 11/01/2027**](Lecture_10/)
+- [PDF](Lecture_10/Lecture10_Interpretable_Machine_Learning.pdf)
+
+[**11. An introduction to explainable AI (XAI) with Shapley values - 11/01/2027**](Lecture_11/)
+- [XAI-Linear Explainer](Lecture_11/XAI.pptx)
+- [XAI-Tree SHAP](Lecture_11/XAI3.pptx)
+- [XAI-Gradient Explainer](Lecture_11/XAI2.pptx)
+- [Bài tập XAI DNA](Lecture_11/DNA_XAI.ipynb)
+- [Bài tập Kernel, Linenear và Tree Explainer](Lecture_11/diabetes_XAI.ipynb)
+- [Bài tập Gradient XAI](Lecture_11/xray_XAI.ipynb)
+
+[**12. Deep Learning and Feature Visualization - 11/01/2027**](Lecture_12/)
+- [PDF](Lecture_10/)
+
+[**13. Introduction to Large Language Model, Agents and their Applications in Genetic Variant Classification  [Hong] - 13/01/2027**](Lecture_13/)
+- [PDF](Lecture_14/Lecture_14_LLM_Agents_in_genetic_variant_classification.pdf)
+- [DeepVAA](https://huggingface.co/spaces/ongxuanhong/deepvaa-acmg-reports)
+- [Report](Lecture_14/DeepVAA_ACMG_Reports.pdf)
+
+[**14. Continual Learning and Its application in Medical Data Analysis - 15/01/2027**](Lecture_14/)
+- [PDF](Lecture_14/)
 
 
